@@ -138,7 +138,7 @@ class _ShadowBarTitle extends StatelessWidget {
         ),
         Expanded(
           child: Text(
-            'RocketClash',
+            appTitle,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             textAlign: TextAlign.center,
