@@ -13,7 +13,7 @@ const appName = 'FlClash';
 
 // Shown in the task switcher and window title; appName stays the
 // subscription user-agent identity airports match on.
-const appTitle = '安卓火箭';
+const appTitle = 'AndroidRocket';
 const appHelperService = 'FlClashHelperService';
 const coreManifestName = 'manifest.json';
 const browserUa =

@@ -1,4 +1,4 @@
-# RocketClash
+# AndroidRocket
 
 An Android network client that brings Shadowrocket-style operation logic to the mihomo core: a flat, cross-subscription server list, graphical per-node chain proxying, and user-defined groups and rules — all driven by dynamic configuration generation.
 
