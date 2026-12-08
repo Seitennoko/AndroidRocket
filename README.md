@@ -4,7 +4,7 @@ An Android network client that brings Shadowrocket-style operation logic to the 
 
 ## Why
 
-Clash-family clients organize servers per profile, with selections stored per group. Shadowrocket users expect the opposite: one flat server list across all subscriptions, exactly one current server, and groups/rules edited as parameters on a config page. RocketClash ports that operation model to Android by treating the generated YAML as output, not input:
+Clash-family clients organize servers per profile, with selections stored per group. Shadowrocket users expect the opposite: one flat server list across all subscriptions, exactly one current server, and groups/rules edited as parameters on a config page. AndroidRocket ports that operation model to Android by treating the generated YAML as output, not input:
 
 - **Parameters in, config out.** Subscriptions are node sources only. The app stores parameters (subscriptions, own nodes, groups, rules, per-node "proxy through" chains) and regenerates a complete mihomo configuration on every change.
 - **Global single selection.** Across all subscription and local nodes there is exactly one current server, matching the Shadowrocket model instead of per-group selections.
